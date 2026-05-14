@@ -1,0 +1,167 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:  #313106;
+    color: rgb(131, 148, 72);
+}
+
+.nav-container{
+    margin-bottom: 70px;
+
+}
+
+h2{
+    margin-bottom: 20px;
+    color: aqua;
+}
+
+.nav1{
+    background-color: rgb(218, 211, 201);
+    padding: 15px;
+}
+
+.nav1 ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+    
+
+    
+}
+
+.nav1 li{
+    display: inline;
+
+}
+.nav1 a{
+    text-decoration: none;
+    color:#050404;
+    padding: 5px 15px;
+    position: relative;
+}
+.nav1 .login-btn{
+    background-color:  rgb(9, 130, 236);
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin: 0;
+    cursor: pointer;
+    color: white;
+
+}
+
+.nav1 a::after{
+    content: "";
+    position: absolute;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(196, 22, 74);
+    transform: scaleX(0);
+    transition: transfor0.3s ease-in-out;
+}
+.nav1 a:hover::after{
+    transform: scaleX(1);
+}
+
+
+.nav2{
+    background-color: #03661b;
+    border: 2px solid red;
+    width: 200px;
+    padding: 12px;
+    
+}
+.nav2 ul{
+    list-style-type:none;
+    margin: 0;
+    padding: 0;
+
+}
+.nav2 li{
+    margin-bottom: 20px;
+}
+
+.nav2 a{
+    text-decoration: none;
+    color: rgb(247, 247, 247);
+    display: block;
+    padding :5px ;
+    width:100%;
+
+}
+.nav2 a:hover{
+    background-color: #020202;
+}
+
+.nav2 .login-btn{
+    background-color:rgb(71, 179, 71);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+
+   
+}
+.nav2 .login-btn:hover{
+    background-color: rgb(153, 62, 62);
+}
+
+.nav3{
+    background-color: #b6ccfe;
+    padding: 10px;
+    border: 2px solid red;
+    
+}
+
+.nav3 ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.nav3 a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    display: block;
+
+}
+.nav3 .dropdown-content{
+    display: none;
+}
+.nav3 .dropdown:hover .dropdown-content{
+    display: block;
+    position:absolute;
+    background-color: white;
+    border-radius: 5px;
+    min-width: 10%;
+}
+
+
+.nav3 .login-btn{
+    background-color: rgb(9, 130, 236);
+    cursor: pointer;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin: 0;
+    cursor: pointer;
+    color: white;
+    
+    
+
+   
+}
+.nav3 .login-btn:hover{
+    background-color: rgb(8, 6, 6);
+    font-weight: 700;
+    font-style: italic;
+}
